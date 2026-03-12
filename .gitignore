@@ -148,6 +148,9 @@ venv.bak/
 .spyderproject
 .spyproject
 
+# macOS Finder files
+.DS_Store
+
 # Rope project settings
 .ropeproject
 
